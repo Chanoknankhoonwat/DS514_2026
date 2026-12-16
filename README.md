@@ -10,7 +10,7 @@
 
 ## 3. แหล่งที่มาของข้อมูล 
 
-* **ชื่อไฟล์ข้อมูล:** [https://www.kaggle.com/code/mnassrib/customer-churn-prediction-telecom-churn-dataset](https://www.kaggle.com/datasets/mnassrib/telecom-churn-datasets) (`churn-bigml-80.csv`)
+* **ชื่อไฟล์ข้อมูล:** (https://www.kaggle.com/datasets/mnassrib/telecom-churn-datasets) (`churn-bigml-80.csv`)
 * **ขนาดของข้อมูล:** 2,666 แถว (Rows) และ 20 คอลัมน์ (Columns)
 * **รายละเอียดตัวแปรสำคัญ (Features):**
   * **ข้อมูลทั่วไปของลูกค้า:** `State` (รัฐ), `Account length` (ระยะเวลาที่เป็นลูกค้า), `Area code` (รหัสพื้นที่)
