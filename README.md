@@ -91,7 +91,7 @@
 * **Data Transformation (การแปลงรูปแบบข้อมูล):**
   * แปลงคอลัมน์ `Area code` จากตัวเลขให้เป็นข้อมูลประเภทหมวดหมู่ (`String/Category`)
   * แปลงข้อมูลประเภท `Yes/No` ในคอลัมน์ `International plan` และ `Voice mail plan` ให้เป็นตัวเลข `1/0`
-  * แปลงตัวแปรเป้าหมาย `Churn` (`True/False`) ให้เป็น `1/0`
+  * แปลงตัวแปรเป้าหมาย `Churn` (`True/False`) ให้เป็นตัวเลข `1/0`
 * **One-Hot Encoding:** แปลงตัวแปรเชิงหมวดหมู่ (`State` และ `Area code`) ด้วยคำสั่ง `pd.get_dummies(..., drop_first=True)` ทำให้ได้จำนวน Features ทั้งหมด 69 คอลัมน์
 * **Train-Test Split:** แบ่งข้อมูลออกเป็นชุดฝึกสอน (**Train 80%** = 2,132 แถว) และชุดทดสอบ (**Test 20%** = 534 แถว) โดยกำหนด `stratify=y` และ `random_state=42` เพื่อรักษาสัดส่วนของคลาส `Churn` ให้เท่ากันทั้งสองชุด
 
